@@ -1,0 +1,14 @@
+.venv/
+venv/
+node_modules/
+local_data/
+*.sqlite3
+*.sqlite3-*
+*.pem
+*.key
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
